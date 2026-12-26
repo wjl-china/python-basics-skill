@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "description": "GitHub 加速前缀列表。可手动增删、调整顺序或设 enabled=false，无需修改脚本逻辑。",
+  "mirrors": [
+    { "name": "ghfast.top", "prefix": "https://ghfast.top/", "enabled": true },
+    { "name": "ghproxy.net", "prefix": "https://ghproxy.net/", "enabled": true },
+    { "name": "gh-proxy.com", "prefix": "https://gh-proxy.com/", "enabled": true },
+    { "name": "ghproxy.cc", "prefix": "https://ghproxy.cc/", "enabled": true },
+    { "name": "mirror.ghproxy.com", "prefix": "https://mirror.ghproxy.com/", "enabled": true }
+  ],
+  "settings": {
+    "probe_timeout_seconds": 5,
+    "probe_range_bytes": 65536,
+    "connect_timeout_seconds": 10,
+    "stall_seconds": 20,
+    "min_speed_bytes_per_sec": 1024,
+    "max_total_minutes": 120,
+    "allow_direct_fallback": false
+  }
+}
