@@ -51,3 +51,7 @@ python-basics-skill/
 ## 适配
 
 面向 Python 3.12 语法；17 个示例脚本均通过 `py_compile` 校验并实际运行验证。
+
+## 其他技能
+
+- GitHub 加速下载 Skill（github-fast-download）：[skills/github-fast-download/](https://github.com/wjl-china/python-basics-skill/tree/main/skills/github-fast-download/) — 多节点自动测速选路、断点续传与完整性校验的 GitHub 加速下载技能。
