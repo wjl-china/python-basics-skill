@@ -55,3 +55,4 @@ python-basics-skill/
 ## 其他技能
 
 - GitHub 加速下载 Skill（github-fast-download）：[skills/github-fast-download/](https://github.com/wjl-china/python-basics-skill/tree/main/skills/github-fast-download/) — 多节点自动测速选路、断点续传与完整性校验的 GitHub 加速下载技能。
+- Windows 11 ARM64 OEM 跨版本升级与激活修复（win11-arm64-oem-upgrade-recovery）：[skills/win11-arm64-oem-upgrade-recovery/](https://github.com/wjl-china/python-basics-skill/tree/main/skills/win11-arm64-oem-upgrade-recovery/) — 面向自带正版 OEM/数字许可证的 ARM64 设备，排查 23H2→26H2 就地升级卡住、SKU 错配与激活失败，含只读检查脚本与排查手册。
